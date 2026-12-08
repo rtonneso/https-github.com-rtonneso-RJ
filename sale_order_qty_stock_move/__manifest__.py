@@ -1,7 +1,7 @@
 {
     "name": "Sale Order Quantity to Stock Move",
     "summary": "Increase or Decrease in stock move quantity per sale order",
-    "version": "17.0.1.0.0",
+    "version": "19.0.1.0.0",
     "category": "Sales",
     "website": "https://github.com/rtonneso/https-github.com-rtonneso-RJ/",
     "author": "Georgie's Ceramic & Clay Co., Konsultoo Software Consulting",

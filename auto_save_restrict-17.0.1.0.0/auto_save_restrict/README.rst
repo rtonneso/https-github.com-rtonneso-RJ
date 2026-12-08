@@ -17,11 +17,15 @@ Company
 License
 -------
 General Public License, Version 3 (LGPL v3).
-(https://www.odoo.com/documentation/user/17.0/legal/licenses/licenses.html)
+(https://www.odoo.com/documentation/user/18.0/legal/licenses/licenses.html)
 
 Credits
 -------
-* Developers: (V17) Developer Anurudh P
+* Developers: (V19) Developer Muhammed Rishad
+              (V18) Developer Muhammed Rishad
+              (V17) Developer Anurudh P
+              (V16) Developer Anurudh P
+
      Contact: odoo@cybrosys.com
 Contacts
 --------

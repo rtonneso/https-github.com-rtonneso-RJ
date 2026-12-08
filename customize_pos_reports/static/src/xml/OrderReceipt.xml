@@ -1,10 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <templates id="template" xml:space="preserve">
+    <!--
+        Hide the "Served by <cashier>" line on POS receipts.
+        Odoo 17 had two lines in the cashier block (a dashed rule and "Served by");
+        Odoo 19 has only the "Served by:" line, so the whole block is removed.
+    -->
     <t
         t-name="customize_pos_reports.ReceiptHeader"
         t-inherit="point_of_sale.ReceiptHeader"
         t-inherit-mode="extension"
     >
-        <xpath expr="//div[hasclass('cashier')]//div[2]" position="replace" />
+        <xpath expr="//div[hasclass('cashier')]" position="replace" />
     </t>
 </templates>
